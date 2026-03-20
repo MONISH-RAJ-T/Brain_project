@@ -1,0 +1,11 @@
+.env
+.env.local
+__pycache__/
+*.py[cod]
+.Python
+*.pyc
+node_modules/
+.next/
+.DS_Store
+*.log
+postgres_data/
